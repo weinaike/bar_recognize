@@ -1,0 +1,1 @@
+Stage 1: identify the morphological features of the galaxy in the attached image, following the Stage 1 protocol in your instructions. Description only — do not classify the galaxy and do not decide whether it has a bar.

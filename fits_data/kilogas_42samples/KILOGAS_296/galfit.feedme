@@ -1,0 +1,37 @@
+================================================================================
+# IMAGE and GALFIT CONTROL PARAMETERS
+A) image.fits          # Input data image (FITS file)
+B) KILOGAS_296_fit.fits      # Output data image block
+C) sigma.fits          # Sigma image name (made from data if blank or "none") 
+D) psf.fits            # Input PSF image and (optional) diffusion kernel
+E) 1                   # PSF fine sampling factor relative to data 
+F) mask.fits           # Bad pixel mask (FITS image or ASCII coord list)
+G) none         # File with parameter constraints (ASCII file) 
+H) 1    229  1    229  # Image region to fit (xmin xmax ymin ymax)
+I) 55     55           # Size of the convolution box (x y)
+J) 22.500              # Magnitude photometric zeropoint 
+K) 0.263  0.263        # Plate scale (dx dy)   [arcsec per pixel]
+O) regular             # Display type (regular, curses, both)
+P) 0                   # Choose: 0=optimize, 1=model, 2=imgblock, 3=subcomps
+# INITIAL FITTING PARAMETERS
+# ------------------------------------------------------------------------------
+# Component 1: Single Sersic
+0) sersic                    #  Component type
+1) 115.248  114.723  1  1       #  Position x, y
+3) 17.3571        1             #  Integrated magnitude
+4) 17.554        1             #  R_e (effective radius)   [pix]
+5) 4.000        1             #  Sersic index n (initial guess)
+6) 0.0000      0             #  -----
+7) 0.0000      0             #  -----
+8) 0.0000      0             #  -----
+9) 0.900        1             #  Axis ratio (b/a)
+10) 63.50        1             #  Position angle (PA) [deg: Up=0, Left=90]
+Z) 0                         #  Skip this model?
+
+# Component 2: Sky background
+0) sky                       #  Component type
+1) 0.00016382      0             #  Sky background [ADUs] - fixed to measured value
+2) 0.0000      0             #  dsky/dx (sky gradient in x)
+3) 0.0000      0             #  dsky/dy (sky gradient in y)
+Z) 0                         #  Skip this model?
+================================================================================

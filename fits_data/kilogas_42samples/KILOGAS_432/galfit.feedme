@@ -1,0 +1,37 @@
+================================================================================
+# IMAGE and GALFIT CONTROL PARAMETERS
+A) image.fits          # Input data image (FITS file)
+B) KILOGAS_432_fit.fits    # Output data image block
+C) sigma.fits          # Sigma image name
+D) psf.fits            # PSF image
+E) 1                  # PSF fine sampling factor relative to data
+F) mask.fits           # Bad pixel mask (FITS image or ASCII coord list)
+G) none                # File with parameter constraints
+H) 1   297  1   297     # Image region to fit (xmin xmax ymin ymax)
+I) 55      55                # Size of the convolution box (x y)
+J) 22.5                   # Magnitude photometric zeropoint
+K) 0.263  0.263                # Plate scale (dx dy)   [arcsec per pixel]
+O) regular                   # Display type (regular, curses, both)
+P) 0                         # Choose: 0=optimize, 1=model, 2/imgblock, 3/subcomps
+# INITIAL FITTING PARAMETERS
+# ------------------------------------------------------------------------------
+# Component 1: Single Sersic
+0) sersic                    #  Component type
+1) 148.500  148.500  1  1       #  Position x, y
+3) 15.0700        1             #  Integrated magnitude
+4) 29.700        1             #  R_e (effective radius)   [pix]
+5) 4.000        1             #  Sersic index n (initial guess)
+6) 0.0000      0             #  -----
+7) 0.0000      0             #  -----
+8) 0.0000      0             #  -----
+9) 0.700        1             #  Axis ratio (b/a)
+10) 45.00        1             #  Position angle (PA) [deg: Up=0, Left=90]
+Z) 0                         #  Skip this model?
+
+# Component 2: Sky background
+0) sky                       #  Component type
+1) 0.00105191      0             #  Sky background [ADUs] - fixed to measured value
+2) 0.0000      0             #  dsky/dx (sky gradient in x)
+3) 0.0000      0             #  dsky/dy (sky gradient in y)
+Z) 0                         #  Skip this model?
+================================================================================

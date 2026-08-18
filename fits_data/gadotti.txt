@@ -1,0 +1,21 @@
+Galaxy	GT
+Plate0270_MJD51909_Fiber095_r	Bar, Bulge, Disk
+Plate0271_MJD51883_Fiber005_r	Bulge, Disk, Nucleus
+Plate0274_MJD51913_Fiber503_r	Bar, Nucleus, Disk, Outdisk
+Plate0276_MJD51909_Fiber629_r	Bar, Bulge, Disk
+Plate0284_MJD51943_Fiber397_r	Bar, Bulge, Disk
+Plate0295_MJD51985_Fiber525_r	Bar, Bulge, Disk
+Plate0300_MJD51943_Fiber581_r	Bar, Bulge, Disk
+Plate0330_MJD52370_Fiber568_r	Bar, Bulge, Disk
+Plate0391_MJD51782_Fiber072_r	Bar, Bulge, Disk
+Plate0391_MJD51782_Fiber501_r	Bar, Disk, Nucleus
+Plate0414_MJD51901_Fiber247_r	Bar, Bulge, Disk
+Plate0436_MJD51883_Fiber493_r	Bar, Bulge, Disk, Lens
+Plate0461_MJD51910_Fiber109_r	Bar, Bulge, Disk, Lens
+Plate0501_MJD52235_Fiber338_r	Bar, Disk, Nucleus
+Plate0535_MJD51999_Fiber497_r	Bar, Bulge, Disk
+Plate0536_MJD52024_Fiber323_r	Bar, Disk, Lens, Nucleus
+Plate0556_MJD51991_Fiber236_r	Bar, Bulge, Disk
+Plate0721_MJD52228_Fiber011_r	Bar, Bulge, Disk
+Plate0765_MJD52254_Fiber182_r	Bar, Bulge, Disk, Lens
+Plate0887_MJD52376_Fiber382_r	Bar, Disk, Nucleus
