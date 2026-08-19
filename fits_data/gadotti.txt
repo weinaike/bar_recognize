@@ -1,6 +1,6 @@
 Galaxy	GT
 Plate0270_MJD51909_Fiber095_r	Bar, Bulge, Disk
-Plate0271_MJD51883_Fiber005_r	Bulge, Disk, Nucleus
+Plate0271_MJD51883_Fiber005_r	Bar, Disk, Nucleus
 Plate0274_MJD51913_Fiber503_r	Bar, Nucleus, Disk, Outdisk
 Plate0276_MJD51909_Fiber629_r	Bar, Bulge, Disk
 Plate0284_MJD51943_Fiber397_r	Bar, Bulge, Disk

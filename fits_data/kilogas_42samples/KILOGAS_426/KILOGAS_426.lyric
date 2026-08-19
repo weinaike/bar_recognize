@@ -1,0 +1,67 @@
+# GalfitS .lyric generated from KILOGAS_426/galfit.feedme  (KILOGAS_426)
+# single sersic, photometry-only mode (Ia15=0, band=sloan_r)
+
+# Region information
+R1) KILOGAS_426
+R2) [206.82720047,3.76738361]
+R3) 0.1
+
+# Image A (sloan_r)
+Ia1) [/home/huhaowen/kilogas_mcp_2_single_new/KILOGAS_426/image.fits,0]
+Ia2) sloan_r
+Ia3) [/home/huhaowen/kilogas_mcp_2_single_new/KILOGAS_426/sigma.fits,0,1]
+Ia4) [/home/huhaowen/kilogas_mcp_2_single_new/KILOGAS_426/psf.fits,0]
+Ia5) 1
+Ia6) [/home/huhaowen/kilogas_mcp_2_single_new/KILOGAS_426/mask.fits,0]
+Ia7) adu   # image unit (raw counts; no BUNIT in header)
+Ia8) 39.0380
+Ia9) 1
+Ia10) 22.5
+Ia11) uniform
+Ia12) [[0.000364156,0.000182078,0.000546234,1.82078e-05,0]]
+Ia13) 0
+Ia14) [[0,-5,5,0.1,0],[0,-5,5,0.1,0]]
+Ia15) 0
+
+# Image atlas
+Aa1) 'sloan'
+Aa2) ['a']
+Aa3) 1
+Aa4) 0
+Aa5) []
+Aa6) []
+Aa7) []
+
+# Profile A (host sersic)
+Pa1) bulge
+Pa2) sersic
+Pa3) [-2.53804e-11,-2,2,0.1,1]   # x-center (arcsec offset from R2)
+Pa4) [-9.54563e-11,-2,2,0.1,1]   # y-center (arcsec offset from R2)
+Pa5) [7.7814,1.55628,38.907,0.1,1]   # Re [arcsec]  (feedme Re_pix x pixsc)
+Pa6) [4,0.1,8,0.1,1]   # Sersic index n
+Pa7) [45,-90,90,1,1]   # PA [deg: Up=0, Left=90]  (feedme 45.0 wrapped)
+Pa8) [0.7,0.05,1,0.01,1]   # axis ratio q=b/a
+Pa9) [[-2,-8,0,0.1,0]]   # log sSFR (fixed, photometry mode)
+Pa10) [[5,0.01,10,0.1,0]]   # burst age [Gyr] (fixed)
+Pa11) [[0.02,0.001,0.04,0.001,0]]   # metallicity (fixed)
+Pa12) [[0.7,0.3,5.1,0.1,0]]   # Av [mag] (fixed)
+Pa13) [100,40,200,1,0]   # velocity dispersion
+Pa14) [9,6,12,0.1,0]   # log stellar mass (fixed)
+Pa15) conti   # SFH type
+Pa16) [-2,-4,-2,0.1,0]   # logU
+Pa26) [3,0,5,0.1,0]   # 2175A bump
+Pa27) 0   # SED model
+Pa28) [8.14,4.5,10,0.1,0]   # log dust mass
+Pa29) [1.0,0.1,50,0.1,0]   # Umin
+Pa30) [1.0,0.47,7.32,0.1,0]   # qPAH
+Pa31) [1.0,1.0,3.0,0.1,0]   # alpha
+Pa32) [0.1,0,1.0,0.1,0]   # gamma
+
+# Galaxy A
+Ga1) host
+Ga2) ['a']
+Ga3) [0.1,0.01,12.0,0.01,0]
+Ga4) 0.1
+Ga5) [1.,0.5,2,0.05,0]
+Ga6) []
+Ga7) 1

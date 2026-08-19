@@ -1,6 +1,6 @@
 galaxy_id	galaxy_dir	has_bar	zoom_half_px	re_obs_px	re_fit_px	companions_masked	status	png
 Plate0270_MJD51909_Fiber095_r	gadotti-org/Plate0270_MJD51909_Fiber095_r	yes					skip(existing)	Plate0270_MJD51909_Fiber095_r_original_zoom.png
-Plate0271_MJD51883_Fiber005_r	gadotti-org/Plate0271_MJD51883_Fiber005_r	no					skip(existing)	Plate0271_MJD51883_Fiber005_r_original_zoom.png
+Plate0271_MJD51883_Fiber005_r	gadotti-org/Plate0271_MJD51883_Fiber005_r	yes					skip(existing)	Plate0271_MJD51883_Fiber005_r_original_zoom.png
 Plate0274_MJD51913_Fiber503_r	gadotti-org/Plate0274_MJD51913_Fiber503_r	yes					skip(existing)	Plate0274_MJD51913_Fiber503_r_original_zoom.png
 Plate0276_MJD51909_Fiber629_r	gadotti-org/Plate0276_MJD51909_Fiber629_r	yes					skip(existing)	Plate0276_MJD51909_Fiber629_r_original_zoom.png
 Plate0284_MJD51943_Fiber397_r	gadotti-org/Plate0284_MJD51943_Fiber397_r	yes					skip(existing)	Plate0284_MJD51943_Fiber397_r_original_zoom.png
@@ -19,19 +19,13 @@ Plate0556_MJD51991_Fiber236_r	gadotti-org/Plate0556_MJD51991_Fiber236_r	yes					
 Plate0721_MJD52228_Fiber011_r	gadotti-org/Plate0721_MJD52228_Fiber011_r	yes					skip(existing)	Plate0721_MJD52228_Fiber011_r_original_zoom.png
 Plate0765_MJD52254_Fiber182_r	gadotti-org/Plate0765_MJD52254_Fiber182_r	yes					skip(existing)	Plate0765_MJD52254_Fiber182_r_original_zoom.png
 Plate0887_MJD52376_Fiber382_r	gadotti-org/Plate0887_MJD52376_Fiber382_r	yes					skip(existing)	Plate0887_MJD52376_Fiber382_r_original_zoom.png
-Plate0269_MJD51910_Fiber003_r	gadotti-80-org/Plate0269_MJD51910_Fiber003_r	no					skip(existing)	Plate0269_MJD51910_Fiber003_r_original_zoom.png
-Plate0269_MJD51910_Fiber430_r	gadotti-80-org/Plate0269_MJD51910_Fiber430_r	no					skip(existing)	Plate0269_MJD51910_Fiber430_r_original_zoom.png
 Plate0269_MJD51910_Fiber526_r	gadotti-80-org/Plate0269_MJD51910_Fiber526_r	yes					skip(existing)	Plate0269_MJD51910_Fiber526_r_original_zoom.png
 Plate0270_MJD51909_Fiber002_r	gadotti-80-org/Plate0270_MJD51909_Fiber002_r	no					skip(existing)	Plate0270_MJD51909_Fiber002_r_original_zoom.png
-Plate0270_MJD51909_Fiber056_r	gadotti-80-org/Plate0270_MJD51909_Fiber056_r	no					skip(existing)	Plate0270_MJD51909_Fiber056_r_original_zoom.png
 Plate0270_MJD51909_Fiber227_r	gadotti-80-org/Plate0270_MJD51909_Fiber227_r	yes					skip(existing)	Plate0270_MJD51909_Fiber227_r_original_zoom.png
 Plate0270_MJD51909_Fiber265_r	gadotti-80-org/Plate0270_MJD51909_Fiber265_r	no					skip(existing)	Plate0270_MJD51909_Fiber265_r_original_zoom.png
 Plate0271_MJD51883_Fiber119_r	gadotti-80-org/Plate0271_MJD51883_Fiber119_r	no					skip(existing)	Plate0271_MJD51883_Fiber119_r_original_zoom.png
 Plate0272_MJD51941_Fiber618_r	gadotti-80-org/Plate0272_MJD51941_Fiber618_r	yes					skip(existing)	Plate0272_MJD51941_Fiber618_r_original_zoom.png
 Plate0276_MJD51909_Fiber589_r	gadotti-80-org/Plate0276_MJD51909_Fiber589_r	no					skip(existing)	Plate0276_MJD51909_Fiber589_r_original_zoom.png
-Plate0278_MJD51900_Fiber260_r	gadotti-80-org/Plate0278_MJD51900_Fiber260_r	no					skip(existing)	Plate0278_MJD51900_Fiber260_r_original_zoom.png
-Plate0279_MJD51984_Fiber225_r	gadotti-80-org/Plate0279_MJD51984_Fiber225_r	no					skip(existing)	Plate0279_MJD51984_Fiber225_r_original_zoom.png
-Plate0282_MJD51658_Fiber478_r	gadotti-80-org/Plate0282_MJD51658_Fiber478_r	no					skip(existing)	Plate0282_MJD51658_Fiber478_r_original_zoom.png
 Plate0294_MJD51986_Fiber339_r	gadotti-80-org/Plate0294_MJD51986_Fiber339_r	yes					skip(existing)	Plate0294_MJD51986_Fiber339_r_original_zoom.png
 Plate0305_MJD51613_Fiber383_r	gadotti-80-org/Plate0305_MJD51613_Fiber383_r	no					skip(existing)	Plate0305_MJD51613_Fiber383_r_original_zoom.png
 Plate0306_MJD51637_Fiber078_r	gadotti-80-org/Plate0306_MJD51637_Fiber078_r	no					skip(existing)	Plate0306_MJD51637_Fiber078_r_original_zoom.png
@@ -43,43 +37,28 @@ Plate0327_MJD52294_Fiber159_r	gadotti-80-org/Plate0327_MJD52294_Fiber159_r	yes		
 Plate0332_MJD52367_Fiber518_r	gadotti-80-org/Plate0332_MJD52367_Fiber518_r	yes					skip(existing)	Plate0332_MJD52367_Fiber518_r_original_zoom.png
 Plate0336_MJD51999_Fiber240_r	gadotti-80-org/Plate0336_MJD51999_Fiber240_r	no					skip(existing)	Plate0336_MJD51999_Fiber240_r_original_zoom.png
 Plate0336_MJD51999_Fiber425_r	gadotti-80-org/Plate0336_MJD51999_Fiber425_r	yes					skip(existing)	Plate0336_MJD51999_Fiber425_r_original_zoom.png
-Plate0336_MJD51999_Fiber496_r	gadotti-80-org/Plate0336_MJD51999_Fiber496_r	no					skip(existing)	Plate0336_MJD51999_Fiber496_r_original_zoom.png
 Plate0340_MJD51990_Fiber014_r	gadotti-80-org/Plate0340_MJD51990_Fiber014_r	yes					skip(existing)	Plate0340_MJD51990_Fiber014_r_original_zoom.png
-Plate0342_MJD51691_Fiber493_r	gadotti-80-org/Plate0342_MJD51691_Fiber493_r	yes					skip(existing)	Plate0342_MJD51691_Fiber493_r_original_zoom.png
 Plate0346_MJD51693_Fiber603_r	gadotti-80-org/Plate0346_MJD51693_Fiber603_r	no					skip(existing)	Plate0346_MJD51693_Fiber603_r_original_zoom.png
 Plate0348_MJD51671_Fiber501_r	gadotti-80-org/Plate0348_MJD51671_Fiber501_r	no					skip(existing)	Plate0348_MJD51671_Fiber501_r_original_zoom.png
 Plate0349_MJD51699_Fiber620_r	gadotti-80-org/Plate0349_MJD51699_Fiber620_r	no					skip(existing)	Plate0349_MJD51699_Fiber620_r_original_zoom.png
-Plate0358_MJD51818_Fiber349_r	gadotti-80-org/Plate0358_MJD51818_Fiber349_r	yes					skip(existing)	Plate0358_MJD51818_Fiber349_r_original_zoom.png
 Plate0363_MJD51989_Fiber285_r	gadotti-80-org/Plate0363_MJD51989_Fiber285_r	yes					skip(existing)	Plate0363_MJD51989_Fiber285_r_original_zoom.png
-Plate0366_MJD52017_Fiber564_r	gadotti-80-org/Plate0366_MJD52017_Fiber564_r	no					skip(existing)	Plate0366_MJD52017_Fiber564_r_original_zoom.png
 Plate0371_MJD52078_Fiber078_r	gadotti-80-org/Plate0371_MJD52078_Fiber078_r	no					skip(existing)	Plate0371_MJD52078_Fiber078_r_original_zoom.png
-Plate0377_MJD52145_Fiber073_r	gadotti-80-org/Plate0377_MJD52145_Fiber073_r	no					skip(existing)	Plate0377_MJD52145_Fiber073_r_original_zoom.png
 Plate0379_MJD51789_Fiber019_r	gadotti-80-org/Plate0379_MJD51789_Fiber019_r	no					skip(existing)	Plate0379_MJD51789_Fiber019_r_original_zoom.png
 Plate0380_MJD51792_Fiber640_r	gadotti-80-org/Plate0380_MJD51792_Fiber640_r	yes					skip(existing)	Plate0380_MJD51792_Fiber640_r_original_zoom.png
 Plate0382_MJD51816_Fiber426_r	gadotti-80-org/Plate0382_MJD51816_Fiber426_r	yes					skip(existing)	Plate0382_MJD51816_Fiber426_r_original_zoom.png
-Plate0384_MJD51821_Fiber417_r	gadotti-80-org/Plate0384_MJD51821_Fiber417_r	no					skip(existing)	Plate0384_MJD51821_Fiber417_r_original_zoom.png
 Plate0387_MJD51791_Fiber398_r	gadotti-80-org/Plate0387_MJD51791_Fiber398_r	no					skip(existing)	Plate0387_MJD51791_Fiber398_r_original_zoom.png
-Plate0389_MJD51795_Fiber370_r	gadotti-80-org/Plate0389_MJD51795_Fiber370_r	no					skip(existing)	Plate0389_MJD51795_Fiber370_r_original_zoom.png
 Plate0390_MJD51900_Fiber012_r	gadotti-80-org/Plate0390_MJD51900_Fiber012_r	no					skip(existing)	Plate0390_MJD51900_Fiber012_r_original_zoom.png
-Plate0395_MJD51783_Fiber259_r	gadotti-80-org/Plate0395_MJD51783_Fiber259_r	no					skip(existing)	Plate0395_MJD51783_Fiber259_r_original_zoom.png
 Plate0395_MJD51783_Fiber298_r	gadotti-80-org/Plate0395_MJD51783_Fiber298_r	yes					skip(existing)	Plate0395_MJD51783_Fiber298_r_original_zoom.png
-Plate0395_MJD51783_Fiber499_r	gadotti-80-org/Plate0395_MJD51783_Fiber499_r	no					skip(existing)	Plate0395_MJD51783_Fiber499_r_original_zoom.png
 Plate0395_MJD51783_Fiber517_r	gadotti-80-org/Plate0395_MJD51783_Fiber517_r	yes					skip(existing)	Plate0395_MJD51783_Fiber517_r_original_zoom.png
 Plate0401_MJD51788_Fiber278_r	gadotti-80-org/Plate0401_MJD51788_Fiber278_r	no					skip(existing)	Plate0401_MJD51788_Fiber278_r_original_zoom.png
-Plate0401_MJD51788_Fiber324_r	gadotti-80-org/Plate0401_MJD51788_Fiber324_r	no					skip(existing)	Plate0401_MJD51788_Fiber324_r_original_zoom.png
-Plate0407_MJD51820_Fiber287_r	gadotti-80-org/Plate0407_MJD51820_Fiber287_r	no					skip(existing)	Plate0407_MJD51820_Fiber287_r_original_zoom.png
 Plate0410_MJD51816_Fiber196_r	gadotti-80-org/Plate0410_MJD51816_Fiber196_r	no					skip(existing)	Plate0410_MJD51816_Fiber196_r_original_zoom.png
 Plate0412_MJD52258_Fiber020_r	gadotti-80-org/Plate0412_MJD52258_Fiber020_r	no					skip(existing)	Plate0412_MJD52258_Fiber020_r_original_zoom.png
 Plate0419_MJD51879_Fiber136_r	gadotti-80-org/Plate0419_MJD51879_Fiber136_r	yes					skip(existing)	Plate0419_MJD51879_Fiber136_r_original_zoom.png
-Plate0425_MJD51898_Fiber023_r	gadotti-80-org/Plate0425_MJD51898_Fiber023_r	no					skip(existing)	Plate0425_MJD51898_Fiber023_r_original_zoom.png
-Plate0426_MJD51882_Fiber223_r	gadotti-80-org/Plate0426_MJD51882_Fiber223_r	no					skip(existing)	Plate0426_MJD51882_Fiber223_r_original_zoom.png
 Plate0427_MJD51900_Fiber499_r	gadotti-80-org/Plate0427_MJD51900_Fiber499_r	no					skip(existing)	Plate0427_MJD51900_Fiber499_r_original_zoom.png
 Plate0428_MJD51883_Fiber346_r	gadotti-80-org/Plate0428_MJD51883_Fiber346_r	no					skip(existing)	Plate0428_MJD51883_Fiber346_r_original_zoom.png
 Plate0435_MJD51882_Fiber502_r	gadotti-80-org/Plate0435_MJD51882_Fiber502_r	no					skip(existing)	Plate0435_MJD51882_Fiber502_r_original_zoom.png
 Plate0443_MJD51873_Fiber060_r	gadotti-80-org/Plate0443_MJD51873_Fiber060_r	no					skip(existing)	Plate0443_MJD51873_Fiber060_r_original_zoom.png
 Plate0467_MJD51901_Fiber147_r	gadotti-80-org/Plate0467_MJD51901_Fiber147_r	yes					skip(existing)	Plate0467_MJD51901_Fiber147_r_original_zoom.png
-Plate0469_MJD51913_Fiber020_r	gadotti-80-org/Plate0469_MJD51913_Fiber020_r	no					skip(existing)	Plate0469_MJD51913_Fiber020_r_original_zoom.png
-Plate0481_MJD51908_Fiber040_r	gadotti-80-org/Plate0481_MJD51908_Fiber040_r	no					skip(existing)	Plate0481_MJD51908_Fiber040_r_original_zoom.png
 Plate0530_MJD52026_Fiber558_r	gadotti-80-org/Plate0530_MJD52026_Fiber558_r	no					skip(existing)	Plate0530_MJD52026_Fiber558_r_original_zoom.png
 Plate0564_MJD52224_Fiber370_r	gadotti-80-org/Plate0564_MJD52224_Fiber370_r	yes					skip(existing)	Plate0564_MJD52224_Fiber370_r_original_zoom.png
 Plate0569_MJD52264_Fiber551_r	gadotti-80-org/Plate0569_MJD52264_Fiber551_r	no					skip(existing)	Plate0569_MJD52264_Fiber551_r_original_zoom.png
@@ -99,45 +78,45 @@ Plate0910_MJD52377_Fiber241_r	gadotti-80-org/Plate0910_MJD52377_Fiber241_r	no			
 Plate0923_MJD52404_Fiber277_r	gadotti-80-org/Plate0923_MJD52404_Fiber277_r	yes					skip(existing)	Plate0923_MJD52404_Fiber277_r_original_zoom.png
 Plate0972_MJD52435_Fiber342_r	gadotti-80-org/Plate0972_MJD52435_Fiber342_r	no					skip(existing)	Plate0972_MJD52435_Fiber342_r_original_zoom.png
 Plate0975_MJD52411_Fiber375_r	gadotti-80-org/Plate0975_MJD52411_Fiber375_r	no					skip(existing)	Plate0975_MJD52411_Fiber375_r_original_zoom.png
-KILOGAS_13	kilogas_42samples/KILOGAS_13	yes					skip(existing)	KILOGAS_13_original_zoom.png
-KILOGAS_24	kilogas_42samples/KILOGAS_24	no					skip(existing)	KILOGAS_24_original_zoom.png
-KILOGAS_25	kilogas_42samples/KILOGAS_25	no					skip(existing)	KILOGAS_25_original_zoom.png
-KILOGAS_46	kilogas_42samples/KILOGAS_46	yes					skip(existing)	KILOGAS_46_original_zoom.png
-KILOGAS_56	kilogas_42samples/KILOGAS_56	no					skip(existing)	KILOGAS_56_original_zoom.png
-KILOGAS_69	kilogas_42samples/KILOGAS_69	no					skip(existing)	KILOGAS_69_original_zoom.png
-KILOGAS_72	kilogas_42samples/KILOGAS_72	no					skip(existing)	KILOGAS_72_original_zoom.png
-KILOGAS_73	kilogas_42samples/KILOGAS_73	yes					skip(existing)	KILOGAS_73_original_zoom.png
-KILOGAS_74	kilogas_42samples/KILOGAS_74	no					skip(existing)	KILOGAS_74_original_zoom.png
-KILOGAS_92	kilogas_42samples/KILOGAS_92	no					skip(existing)	KILOGAS_92_original_zoom.png
-KILOGAS_93	kilogas_42samples/KILOGAS_93	yes					skip(existing)	KILOGAS_93_original_zoom.png
-KILOGAS_99	kilogas_42samples/KILOGAS_99	yes					skip(existing)	KILOGAS_99_original_zoom.png
-KILOGAS_101	kilogas_42samples/KILOGAS_101	yes					skip(existing)	KILOGAS_101_original_zoom.png
-KILOGAS_102	kilogas_42samples/KILOGAS_102	yes					skip(existing)	KILOGAS_102_original_zoom.png
-KILOGAS_114	kilogas_42samples/KILOGAS_114	no					skip(existing)	KILOGAS_114_original_zoom.png
-KILOGAS_120	kilogas_42samples/KILOGAS_120	yes					skip(existing)	KILOGAS_120_original_zoom.png
-KILOGAS_163	kilogas_42samples/KILOGAS_163	yes					skip(existing)	KILOGAS_163_original_zoom.png
-KILOGAS_213	kilogas_42samples/KILOGAS_213	no					skip(existing)	KILOGAS_213_original_zoom.png
-KILOGAS_221	kilogas_42samples/KILOGAS_221	no					skip(existing)	KILOGAS_221_original_zoom.png
-KILOGAS_225	kilogas_42samples/KILOGAS_225	yes					skip(existing)	KILOGAS_225_original_zoom.png
-KILOGAS_228	kilogas_42samples/KILOGAS_228	yes					skip(existing)	KILOGAS_228_original_zoom.png
-KILOGAS_230	kilogas_42samples/KILOGAS_230	yes					skip(existing)	KILOGAS_230_original_zoom.png
-KILOGAS_231	kilogas_42samples/KILOGAS_231	yes					skip(existing)	KILOGAS_231_original_zoom.png
-KILOGAS_238	kilogas_42samples/KILOGAS_238	yes					skip(existing)	KILOGAS_238_original_zoom.png
-KILOGAS_270	kilogas_42samples/KILOGAS_270	no					skip(existing)	KILOGAS_270_original_zoom.png
-KILOGAS_280	kilogas_42samples/KILOGAS_280	no					skip(existing)	KILOGAS_280_original_zoom.png
-KILOGAS_292	kilogas_42samples/KILOGAS_292	no					skip(existing)	KILOGAS_292_original_zoom.png
-KILOGAS_296	kilogas_42samples/KILOGAS_296	yes					skip(existing)	KILOGAS_296_original_zoom.png
-KILOGAS_308	kilogas_42samples/KILOGAS_308	yes					skip(existing)	KILOGAS_308_original_zoom.png
-KILOGAS_319	kilogas_42samples/KILOGAS_319	no					skip(existing)	KILOGAS_319_original_zoom.png
-KILOGAS_332	kilogas_42samples/KILOGAS_332	no					skip(existing)	KILOGAS_332_original_zoom.png
-KILOGAS_333	kilogas_42samples/KILOGAS_333	no					skip(existing)	KILOGAS_333_original_zoom.png
-KILOGAS_334	kilogas_42samples/KILOGAS_334	no					skip(existing)	KILOGAS_334_original_zoom.png
-KILOGAS_347	kilogas_42samples/KILOGAS_347	yes					skip(existing)	KILOGAS_347_original_zoom.png
-KILOGAS_353	kilogas_42samples/KILOGAS_353	yes					skip(existing)	KILOGAS_353_original_zoom.png
-KILOGAS_367	kilogas_42samples/KILOGAS_367	no					skip(existing)	KILOGAS_367_original_zoom.png
-KILOGAS_374	kilogas_42samples/KILOGAS_374	yes					skip(existing)	KILOGAS_374_original_zoom.png
-KILOGAS_411	kilogas_42samples/KILOGAS_411	yes					skip(existing)	KILOGAS_411_original_zoom.png
-KILOGAS_419	kilogas_42samples/KILOGAS_419	yes					skip(existing)	KILOGAS_419_original_zoom.png
-KILOGAS_426	kilogas_42samples/KILOGAS_426	no					skip(existing)	KILOGAS_426_original_zoom.png
-KILOGAS_432	kilogas_42samples/KILOGAS_432	no					skip(existing)	KILOGAS_432_original_zoom.png
-KILOGAS_445	kilogas_42samples/KILOGAS_445	no					skip(existing)	KILOGAS_445_original_zoom.png
+KILOGAS_13	kilogas_42samples/KILOGAS_13	yes	20.2	8.1	27.4	0	success	KILOGAS_13_original_zoom.png
+KILOGAS_24	kilogas_42samples/KILOGAS_24	no	20.6	8.2	29.7	0	success	KILOGAS_24_original_zoom.png
+KILOGAS_25	kilogas_42samples/KILOGAS_25	no	43.7	17.5	34.3	0	success	KILOGAS_25_original_zoom.png
+KILOGAS_46	kilogas_42samples/KILOGAS_46	yes	46.0	18.4	22.9	0	success	KILOGAS_46_original_zoom.png
+KILOGAS_56	kilogas_42samples/KILOGAS_56	no	30.4	12.2	17.4	0	success	KILOGAS_56_original_zoom.png
+KILOGAS_69	kilogas_42samples/KILOGAS_69	no	45.6	18.2	34.3	0	success	KILOGAS_69_original_zoom.png
+KILOGAS_72	kilogas_42samples/KILOGAS_72	no	44.3	17.7	25.9	0	success	KILOGAS_72_original_zoom.png
+KILOGAS_73	kilogas_42samples/KILOGAS_73	yes	43.2	17.3	55.8	0	success	KILOGAS_73_original_zoom.png
+KILOGAS_74	kilogas_42samples/KILOGAS_74	no	52.7	21.1	42.5	0	success	KILOGAS_74_original_zoom.png
+KILOGAS_92	kilogas_42samples/KILOGAS_92	no	27.6	11.0	29.7	0	success	KILOGAS_92_original_zoom.png
+KILOGAS_93	kilogas_42samples/KILOGAS_93	yes	47.4	19.0	34.3	0	success	KILOGAS_93_original_zoom.png
+KILOGAS_99	kilogas_42samples/KILOGAS_99	yes	23.0	9.2	17.7	0	success	KILOGAS_99_original_zoom.png
+KILOGAS_101	kilogas_42samples/KILOGAS_101	yes	27.0	10.8	25.2	0	success	KILOGAS_101_original_zoom.png
+KILOGAS_102	kilogas_42samples/KILOGAS_102	yes	28.0	11.2	34.3	0	success	KILOGAS_102_original_zoom.png
+KILOGAS_114	kilogas_42samples/KILOGAS_114	no	46.1	18.4	34.3	0	success	KILOGAS_114_original_zoom.png
+KILOGAS_120	kilogas_42samples/KILOGAS_120	yes	52.6	21.0	25.5	0	success	KILOGAS_120_original_zoom.png
+KILOGAS_163	kilogas_42samples/KILOGAS_163	yes	23.7	9.5	22.9	0	success	KILOGAS_163_original_zoom.png
+KILOGAS_213	kilogas_42samples/KILOGAS_213	no	37.8	15.1	34.3	0	success	KILOGAS_213_original_zoom.png
+KILOGAS_221	kilogas_42samples/KILOGAS_221	no	45.3	18.1	22.9	0	success	KILOGAS_221_original_zoom.png
+KILOGAS_225	kilogas_42samples/KILOGAS_225	no	28.5	11.4	29.7	0	success	KILOGAS_225_original_zoom.png
+KILOGAS_228	kilogas_42samples/KILOGAS_228	no	25.1	10.0	22.9	0	success	KILOGAS_228_original_zoom.png
+KILOGAS_230	kilogas_42samples/KILOGAS_230	yes	54.1	21.6	22.9	0	success	KILOGAS_230_original_zoom.png
+KILOGAS_231	kilogas_42samples/KILOGAS_231	yes	48.0	19.2	22.9	0	success	KILOGAS_231_original_zoom.png
+KILOGAS_238	kilogas_42samples/KILOGAS_238	yes	60.4	24.2	29.7	0	success	KILOGAS_238_original_zoom.png
+KILOGAS_270	kilogas_42samples/KILOGAS_270	no	20.0	7.1	34.3	0	success	KILOGAS_270_original_zoom.png
+KILOGAS_280	kilogas_42samples/KILOGAS_280	no	20.0	6.4	5.9	0	success	KILOGAS_280_original_zoom.png
+KILOGAS_292	kilogas_42samples/KILOGAS_292	no	46.7	18.7	34.3	0	success	KILOGAS_292_original_zoom.png
+KILOGAS_296	kilogas_42samples/KILOGAS_296	yes	25.1	10.0	17.6	0	success	KILOGAS_296_original_zoom.png
+KILOGAS_308	kilogas_42samples/KILOGAS_308	yes	57.7	23.1	24.3	0	success	KILOGAS_308_original_zoom.png
+KILOGAS_319	kilogas_42samples/KILOGAS_319	no	20.0	5.7	12.3	0	success	KILOGAS_319_original_zoom.png
+KILOGAS_332	kilogas_42samples/KILOGAS_332	no	35.1	14.0	22.9	0	success	KILOGAS_332_original_zoom.png
+KILOGAS_333	kilogas_42samples/KILOGAS_333	no	34.8	13.9	18.5	0	success	KILOGAS_333_original_zoom.png
+KILOGAS_334	kilogas_42samples/KILOGAS_334	no	56.4	22.6	42.0	0	success	KILOGAS_334_original_zoom.png
+KILOGAS_347	kilogas_42samples/KILOGAS_347	yes	34.8	13.9	18.3	0	success	KILOGAS_347_original_zoom.png
+KILOGAS_353	kilogas_42samples/KILOGAS_353	yes	22.6	9.1	10.9	0	success	KILOGAS_353_original_zoom.png
+KILOGAS_367	kilogas_42samples/KILOGAS_367	no	35.5	14.2	19.1	0	success	KILOGAS_367_original_zoom.png
+KILOGAS_374	kilogas_42samples/KILOGAS_374	no	27.5	11.0	22.9	0	success	KILOGAS_374_original_zoom.png
+KILOGAS_411	kilogas_42samples/KILOGAS_411	yes	42.5	17.0	22.9	0	success	KILOGAS_411_original_zoom.png
+KILOGAS_419	kilogas_42samples/KILOGAS_419	yes	32.0	12.8	25.0	0	success	KILOGAS_419_original_zoom.png
+KILOGAS_426	kilogas_42samples/KILOGAS_426	no	66.0	26.4	29.7	0	success	KILOGAS_426_original_zoom.png
+KILOGAS_432	kilogas_42samples/KILOGAS_432	no	27.0	10.8	29.7	0	success	KILOGAS_432_original_zoom.png
+KILOGAS_445	kilogas_42samples/KILOGAS_445	no	42.9	17.1	34.3	0	success	KILOGAS_445_original_zoom.png

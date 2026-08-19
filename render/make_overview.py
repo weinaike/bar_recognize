@@ -36,7 +36,8 @@ GREYS_R = colormaps['Greys_r']
 
 
 def stretch_tile(sci: np.ndarray, mask: np.ndarray,
-                 vmax_percentile: float = 99.99) -> np.ndarray:
+                 vmax_percentile: float = 99.99,
+                 asinh_mult: float = 2.0) -> np.ndarray:
     """单格 asinh 拉伸（与 render_original.py 第二张子图同参：vmax=99.99th pctl）。
 
     掩膜像素与单图 render_asinh_panel 的 overlay 一致涂黑（该 overlay 为
@@ -44,6 +45,8 @@ def stretch_tile(sci: np.ndarray, mask: np.ndarray,
 
     Args:
         vmax_percentile: vmax 取值百分位（99.99 对应第二张子图，99.999 更高对比）。
+        asinh_mult: asinh_a 系数；默认 2.0 与子图一致，调小（如 0.5）压暗
+            天光/中间调、拉大观感动态范围。
 
     Returns:
         (tile, tile, 3) uint8 RGB。
@@ -56,7 +59,7 @@ def stretch_tile(sci: np.ndarray, mask: np.ndarray,
     vmax = np.percentile(sci[good], vmax_percentile)
     if vmax - vmin <= 0:
         vmax = vmin + 1e-10
-    asinh_a = min(0.5, std / (vmax - vmin) * 2.0)
+    asinh_a = min(0.5, std / (vmax - vmin) * asinh_mult)
     norm = simple_norm(sci, 'asinh', vmin=vmin, vmax=vmax, asinh_a=asinh_a)
     rgb = GREYS_R(norm(np.nan_to_num(sci, nan=vmin)))[..., :3]
     rgb = (rgb * 255).astype(np.uint8)
@@ -73,6 +76,8 @@ def main() -> int:
                     help="输出 PNG（默认 zoom_overview_p<pctl>.png，如 zoom_overview_p99.99.png）")
     ap.add_argument("--vmax-pctl", type=float, default=99.99,
                     help="单格 asinh 拉伸 vmax 百分位（默认 99.99；99.999 为高对比版）")
+    ap.add_argument("--asinh-mult", type=float, default=2.0,
+                    help="asinh_a 系数（默认 2.0 与子图一致；调小如 0.5 压暗天光、拉大动态范围）")
     ap.add_argument("--cols", type=int, default=12, help="每行列数（默认 12）")
     ap.add_argument("--rows", type=int, default=12,
                     help="固定行数（默认 12；星系不足时补空格，保证 12x12=1536x1536）")
@@ -127,7 +132,8 @@ def main() -> int:
             zoom = sci[iy0:iy1 + 1, ix0:ix1 + 1]
             zmask = mask[iy0:iy1 + 1, ix0:ix1 + 1]
 
-            rgb = stretch_tile(zoom, zmask, vmax_percentile=args.vmax_pctl)
+            rgb = stretch_tile(zoom, zmask, vmax_percentile=args.vmax_pctl,
+                               asinh_mult=args.asinh_mult)
             # 无插值重采样到 tile 大小（取整最近邻；zoom 框均 >=40px，缩放为主）
             yy = np.linspace(0, rgb.shape[0] - 1, t).round().astype(int)
             xx = np.linspace(0, rgb.shape[1] - 1, t).round().astype(int)
